@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Font smoothing & reset */
+html, body {
+  height: 100%;
+    margin: 0;
+      -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Scrollbar custom */
+        ::-webkit-scrollbar {
+          width: 8px;
+            height: 8px;
+            }
+            ::-webkit-scrollbar-track {
+              background: #001f27;
+              }
+              ::-webkit-scrollbar-thumb {
+                background: #00ffd5;
+                  border-radius: 6px;
+                  }
+                  ::-webkit-scrollbar-thumb:hover {
+                    background: #00e6bf;
+                    }
+
+                    /* Animasi hujan (rain effect) */
+                    @keyframes fall {
+                      to {
+                          transform: translateY(300vh);
+                            }
+                            }
+                            .animate-fall {
+                              animation: fall 6s linear infinite;
+                              }
